@@ -1,5 +1,15 @@
-/*To write a C program to take user input of name, age, and marks in three subjects and print the details in a formatted way. */
+/*To write a C program to evaluate the following equations: 
+
+(i) V = u + at.  
+
+(ii) S = ut+1/2at2 
+
+ (iii) T=2*a+√b+9c  
+
+(iv) H=√b2+ p2*/
 #include <stdio.h> 
+
+#include <math.h> 
 
  
 
@@ -7,58 +17,38 @@ int main()
 
 { 
 
-    char name[50]; 
+    float u, a, t, b, c, p; 
 
-    int age; 
-
-    float mark1, mark2, mark3; 
+    float V, S, T, H; 
 
  
 
-    printf("Enter Name: "); 
+    printf("Enter values of u, a, t, b, c, p: "); 
 
-    scanf("%s", name); 
-
- 
-
-    printf("Enter Age: "); 
-
-    scanf("%d", &age); 
+    scanf("%f %f %f %f %f %f", &u, &a, &t, &b, &c, &p); 
 
  
 
-    printf("Enter Marks in Subject 1: "); 
+    V = u + a * t; 
 
-    scanf("%f", &mark1); 
+    S = u * t + 0.5 * a * t * t; 
 
- 
+    T = 2 * a + sqrt(b) + 9 * c; 
 
-    printf("Enter Marks in Subject 2: "); 
-
-    scanf("%f", &mark2); 
+    H = sqrt(b * b + p * p); 
 
  
 
-    printf("Enter Marks in Subject 3: "); 
+    printf("\nV = %.2f", V); 
 
-    scanf("%f", &mark3); 
+    printf("\nS = %.2f", S); 
 
- 
+    printf("\nT = %.2f", T); 
 
-    printf("\n--- Student Details ---\n"); 
-
-    printf("Name  : %s\n", name); 
-
-    printf("Age   : %d\n", age); 
-
-    printf("Subject 1 Marks : %.2f\n", mark1); 
-
-    printf("Subject 2 Marks : %.2f\n", mark2); 
-
-    printf("Subject 3 Marks : %.2f\n", mark3); 
+    printf("\nH = %.2f", H); 
 
  
 
     return 0; 
 
-} 
+}
