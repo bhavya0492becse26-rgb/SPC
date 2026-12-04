@@ -1,0 +1,13 @@
+rithmetic operations are the most basic operations available in a programming languages. Mainly used arithmetic operations are
+
+Addition
+Subtraction
+Multiplication
+Division
+Modulo / Modulus
+Now, the task is to complete the fun
+
+int add (int a , int b){
+  // Write your code here
+    return a+b;
+}
