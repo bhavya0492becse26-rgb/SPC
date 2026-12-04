@@ -1,0 +1,25 @@
+iven 2 numbers a and b, you need to write a function which will print all odd numbers between these two given numbers
+
+#include <stdio.h>
+
+void printOddNumbers(int a, int b) {
+    // Ensure a is the smaller number in case a > b
+    if (a > b) {
+        int temp = a;
+        a = b;
+        b = temp;
+    }
+
+    for (int i = a; i <= b; i++) {
+        if (i % 2 != 0) {
+            printf("%d ", i);
+        }
+    }
+    printf("\n");
+}
+
+int main() {
+    int a = 3, b = 12;
+    printOddNumbers(a, b);
+    return 0;
+}
